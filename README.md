@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/subscription-tracker-ai-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/subscription-tracker-ai-mcp.html)
 
 # Subscription Tracker Ai MCP
 
@@ -12,7 +11,6 @@ mcp-name: io.github.CSOAI-ORG/subscription-tracker-ai-mcp
 # Subscription Tracker Ai
 
 [![PyPI](https://img.shields.io/pypi/v/subscription-tracker-ai-mcp)](https://pypi.org/project/subscription-tracker-ai-mcp/) [![Python](https://img.shields.io/pypi/pyversions/subscription-tracker-ai-mcp)](https://pypi.org/project/subscription-tracker-ai-mcp/)
-
 
 > By [MEOK AI Labs](https://meok.ai) — Track SaaS subscriptions, renewal dates, spending, and find duplicate services. By MEOK AI Labs.
 
@@ -98,11 +96,8 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-
 → Full catalogue: [councilof.ai](https://councilof.ai)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
-
 
 ## Configuration
 
